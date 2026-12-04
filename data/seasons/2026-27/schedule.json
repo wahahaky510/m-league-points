@@ -5043,27 +5043,113 @@
     "date": "2026-12-04",
     "weekday": "金",
     "teams": [
-      "EARTH JETS",
-      "TEAM RAIDEN / 雷電",
+      "U-NEXT Pirates",
       "BEAST X",
-      "U-NEXT Pirates"
+      "TEAM RAIDEN / 雷電",
+      "EARTH JETS"
     ],
-    "finished": false,
+    "finished": true,
     "key": "L001_S025_0048-0",
-    "results": null
+    "results": [
+      {
+        "round": "第1回戦",
+        "scores": [
+          [
+            "仲林圭",
+            74.0
+          ],
+          [
+            "下石戟",
+            24.5
+          ],
+          [
+            "萩原聖人",
+            -38.1
+          ],
+          [
+            "三浦智博",
+            -60.4
+          ]
+        ]
+      },
+      {
+        "round": "第2回戦",
+        "scores": [
+          [
+            "石井一馬",
+            63.5
+          ],
+          [
+            "鈴木優",
+            15.1
+          ],
+          [
+            "瀬戸熊直樹",
+            -18.7
+          ],
+          [
+            "中田花奈",
+            -59.9
+          ]
+        ]
+      }
+    ]
   },
   {
     "date": "2026-12-04",
     "weekday": "金",
     "teams": [
       "EX風林火山",
-      "KADOKAWAサクラナイツ",
       "KONAMI 麻雀格闘倶楽部",
-      "渋谷ABEMAS"
+      "渋谷ABEMAS",
+      "KADOKAWAサクラナイツ"
     ],
-    "finished": false,
+    "finished": true,
     "key": "L001_S025_0048-1",
-    "results": null
+    "results": [
+      {
+        "round": "第1回戦",
+        "scores": [
+          [
+            "内川幸太郎",
+            68.1
+          ],
+          [
+            "伊達朱里紗",
+            18.1
+          ],
+          [
+            "多井隆晴",
+            -24.4
+          ],
+          [
+            "岡田紗佳",
+            -61.8
+          ]
+        ]
+      },
+      {
+        "round": "第2回戦",
+        "scores": [
+          [
+            "勝又健志",
+            97.9
+          ],
+          [
+            "堀慎吾",
+            13.0
+          ],
+          [
+            "佐々木寿人",
+            -10.2
+          ],
+          [
+            "松本吉弘",
+            -100.7
+          ]
+        ]
+      }
+    ]
   },
   {
     "date": "2026-12-07",
