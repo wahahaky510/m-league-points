@@ -4,21 +4,14 @@
     "team": "TEAM RAIDEN / 雷電",
     "short": "雷電",
     "owner": "ゆうま",
-    "point": 572.2
-  },
-  {
-    "player": "HIRO 柴田",
-    "team": "EARTH JETS",
-    "short": "ジェッツ",
-    "owner": "にの",
-    "point": 468.1
+    "point": 551.6
   },
   {
     "player": "渡辺 太",
     "team": "赤坂ドリブンズ",
     "short": "ドリブンズ",
     "owner": "とかじ",
-    "point": 450.4
+    "point": 463.6
   },
   {
     "player": "瀬戸熊 直樹",
@@ -28,25 +21,32 @@
     "point": 431.7
   },
   {
+    "player": "HIRO 柴田",
+    "team": "EARTH JETS",
+    "short": "ジェッツ",
+    "owner": "にの",
+    "point": 418.6
+  },
+  {
     "player": "勝又 健志",
     "team": "EX風林火山",
     "short": "風林火山",
     "owner": "まさき",
-    "point": 317.2
+    "point": 373.1
   },
   {
     "player": "尻無濱 航",
     "team": "KADOKAWAサクラナイツ",
     "short": "サクラナイツ",
     "owner": "ゆうま",
-    "point": 264.0
+    "point": 331.2
   },
   {
     "player": "醍醐 大",
     "team": "セガサミーフェニックス",
     "short": "フェニックス",
     "owner": "れお",
-    "point": 262.1
+    "point": 241.5
   },
   {
     "player": "堀 慎吾",
@@ -63,11 +63,11 @@
     "point": 189.8
   },
   {
-    "player": "岡田 紗佳",
-    "team": "KADOKAWAサクラナイツ",
-    "short": "サクラナイツ",
-    "owner": "ゆうま",
-    "point": 159.4
+    "player": "鈴木 大介",
+    "team": "BEAST X",
+    "short": "ビースト",
+    "owner": "いつき",
+    "point": 160.2
   },
   {
     "player": "仲林 圭",
@@ -84,11 +84,11 @@
     "point": 139.6
   },
   {
-    "player": "鈴木 大介",
-    "team": "BEAST X",
-    "short": "ビースト",
-    "owner": "いつき",
-    "point": 99.9
+    "player": "岡田 紗佳",
+    "team": "KADOKAWAサクラナイツ",
+    "short": "サクラナイツ",
+    "owner": "ゆうま",
+    "point": 99.1
   },
   {
     "player": "高宮 まり",
@@ -130,7 +130,7 @@
     "team": "赤坂ドリブンズ",
     "short": "ドリブンズ",
     "owner": "とかじ",
-    "point": -44.7
+    "point": -40.3
   },
   {
     "player": "園田 賢",
@@ -158,14 +158,7 @@
     "team": "セガサミーフェニックス",
     "short": "フェニックス",
     "owner": "れお",
-    "point": -74.9
-  },
-  {
-    "player": "三浦 智博",
-    "team": "EARTH JETS",
-    "short": "ジェッツ",
-    "owner": "にの",
-    "point": -75.9
+    "point": -64.8
   },
   {
     "player": "伊達 朱里紗",
@@ -193,14 +186,21 @@
     "team": "EX風林火山",
     "short": "風林火山",
     "owner": "まさき",
-    "point": -99.6
+    "point": -89.8
+  },
+  {
+    "player": "三浦 智博",
+    "team": "EARTH JETS",
+    "short": "ジェッツ",
+    "owner": "にの",
+    "point": -128.3
   },
   {
     "player": "多井 隆晴",
     "team": "渋谷ABEMAS",
     "short": "アベマズ",
     "owner": "にの",
-    "point": -114.1
+    "point": -136.2
   },
   {
     "player": "竹内 元太",
@@ -217,18 +217,18 @@
     "point": -148.0
   },
   {
-    "player": "白鳥 翔",
-    "team": "渋谷ABEMAS",
-    "short": "アベマズ",
-    "owner": "にの",
-    "point": -189.2
-  },
-  {
     "player": "下石 戟",
     "team": "BEAST X",
     "short": "ビースト",
     "owner": "いつき",
-    "point": -218.3
+    "point": -231.9
+  },
+  {
+    "player": "白鳥 翔",
+    "team": "渋谷ABEMAS",
+    "short": "アベマズ",
+    "owner": "にの",
+    "point": -240.2
   },
   {
     "player": "日向 藍子",
@@ -277,6 +277,6 @@
     "team": "TEAM RAIDEN / 雷電",
     "short": "雷電",
     "owner": "ゆうま",
-    "point": -583.0
+    "point": -513.8
   }
 ]
