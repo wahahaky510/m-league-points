@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "season": "2026-27",
   "teams": [
     {
       "team": "赤坂ドリブンズ",
       "short": "ドリブンズ",
       "owner": "とかじ",
-      "point": 520.5,
+      "point": 515.1,
       "color": "#95c500",
       "top": "赤坂",
       "main": "ドリブンズ",
-      "games": 86
+      "games": 88
     },
     {
       "team": "セガサミーフェニックス",
       "short": "フェニックス",
       "owner": "れお",
-      "point": 299.6,
+      "point": 398.6,
       "color": "#dd6b03",
       "top": "セガサミー",
       "main": "フェニックス",
-      "games": 86
+      "games": 88
     },
     {
       "team": "KADOKAWAサクラナイツ",
@@ -36,61 +36,61 @@
       "team": "TEAM RAIDEN / 雷電",
       "short": "雷電",
       "owner": "ゆうま",
-      "point": 188.1,
+      "point": 214.9,
       "color": "#e59b19",
       "top": "TEAM",
       "main": "雷電",
-      "games": 86
+      "games": 88
     },
     {
       "team": "EARTH JETS",
       "short": "ジェッツ",
       "owner": "にの",
-      "point": 38.5,
+      "point": 75.2,
       "color": "#04431f",
       "top": "EARTH",
       "main": "JETS",
-      "games": 86
+      "games": 88
     },
     {
       "team": "KONAMI 麻雀格闘倶楽部",
       "short": "ファイトクラブ",
       "owner": "とかじ",
-      "point": 18.2,
+      "point": 11.5,
       "color": "#e50104",
       "top": "KONAMI",
       "main": "麻雀格闘倶楽部",
-      "games": 86
+      "games": 88
     },
     {
       "team": "U-NEXT Pirates",
       "short": "パイレーツ",
       "owner": "やはぎ",
-      "point": -70.0,
+      "point": -190.4,
       "color": "#0e027d",
       "top": "U-NEXT",
       "main": "Pirates",
-      "games": 86
-    },
-    {
-      "team": "EX風林火山",
-      "short": "風林火山",
-      "owner": "まさき",
-      "point": -240.5,
-      "color": "#a70008",
-      "top": "EX",
-      "main": "風林火山",
-      "games": 86
+      "games": 88
     },
     {
       "team": "BEAST X",
       "short": "ビースト",
       "owner": "いつき",
-      "point": -291.0,
+      "point": -230.0,
       "color": "#024958",
       "top": "x",
       "main": "BEAST",
-      "games": 86
+      "games": 88
+    },
+    {
+      "team": "EX風林火山",
+      "short": "風林火山",
+      "owner": "まさき",
+      "point": -331.5,
+      "color": "#a70008",
+      "top": "EX",
+      "main": "風林火山",
+      "games": 88
     },
     {
       "team": "渋谷ABEMAS",
@@ -106,7 +106,7 @@
   "members": [
     {
       "name": "とかじ",
-      "point": 538.7,
+      "point": 526.6,
       "teams": [
         "赤坂ドリブンズ",
         "KONAMI 麻雀格闘倶楽部"
@@ -114,7 +114,7 @@
     },
     {
       "name": "ゆうま",
-      "point": 481.4,
+      "point": 508.2,
       "teams": [
         "KADOKAWAサクラナイツ",
         "TEAM RAIDEN / 雷電"
@@ -122,35 +122,35 @@
     },
     {
       "name": "れお",
-      "point": 299.6,
+      "point": 398.6,
       "teams": [
         "セガサミーフェニックス"
       ]
     },
     {
       "name": "やはぎ",
-      "point": -70.0,
+      "point": -190.4,
       "teams": [
         "U-NEXT Pirates"
       ]
     },
     {
-      "name": "まさき",
-      "point": -240.5,
-      "teams": [
-        "EX風林火山"
-      ]
-    },
-    {
       "name": "いつき",
-      "point": -291.0,
+      "point": -230.0,
       "teams": [
         "BEAST X"
       ]
     },
     {
+      "name": "まさき",
+      "point": -331.5,
+      "teams": [
+        "EX風林火山"
+      ]
+    },
+    {
       "name": "にの",
-      "point": -718.2,
+      "point": -681.5,
       "teams": [
         "EARTH JETS",
         "渋谷ABEMAS"
