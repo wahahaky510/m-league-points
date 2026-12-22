@@ -6163,27 +6163,113 @@
     "date": "2026-12-22",
     "weekday": "火",
     "teams": [
-      "EARTH JETS",
-      "KADOKAWAサクラナイツ",
       "セガサミーフェニックス",
-      "TEAM RAIDEN / 雷電"
+      "TEAM RAIDEN / 雷電",
+      "EARTH JETS",
+      "KADOKAWAサクラナイツ"
     ],
-    "finished": false,
+    "finished": true,
     "key": "L001_S025_0058-0",
-    "results": null
+    "results": [
+      {
+        "round": "第1回戦",
+        "scores": [
+          [
+            "竹内元太",
+            58.0
+          ],
+          [
+            "黒沢咲",
+            15.0
+          ],
+          [
+            "HIRO柴田",
+            -20.4
+          ],
+          [
+            "尻無濱航",
+            -52.6
+          ]
+        ]
+      },
+      {
+        "round": "第2回戦",
+        "scores": [
+          [
+            "三浦智博",
+            58.4
+          ],
+          [
+            "堀慎吾",
+            11.9
+          ],
+          [
+            "瀬戸熊直樹",
+            -17.5
+          ],
+          [
+            "茅森早香",
+            -52.8
+          ]
+        ]
+      }
+    ]
   },
   {
     "date": "2026-12-22",
     "weekday": "火",
     "teams": [
-      "KONAMI 麻雀格闘倶楽部",
       "渋谷ABEMAS",
       "BEAST X",
-      "U-NEXT Pirates"
+      "U-NEXT Pirates",
+      "KONAMI 麻雀格闘倶楽部"
     ],
-    "finished": false,
+    "finished": true,
     "key": "L001_S025_0058-1",
-    "results": null
+    "results": [
+      {
+        "round": "第1回戦",
+        "scores": [
+          [
+            "松本吉弘",
+            61.1
+          ],
+          [
+            "下石戟",
+            17.7
+          ],
+          [
+            "鈴木優",
+            -18.6
+          ],
+          [
+            "佐々木寿人",
+            -60.2
+          ]
+        ]
+      },
+      {
+        "round": "第2回戦",
+        "scores": [
+          [
+            "瑞原明奈",
+            76.6
+          ],
+          [
+            "伊達朱里紗",
+            13.5
+          ],
+          [
+            "多井隆晴",
+            -30.5
+          ],
+          [
+            "鈴木大介",
+            -59.6
+          ]
+        ]
+      }
+    ]
   },
   {
     "date": "2026-12-24",
