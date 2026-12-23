@@ -18,6 +18,16 @@ on:
         required: false
         default: ""
 
+      target:
+        description: "あおり対象（任意。自由文の指定が優先）"
+        type: choice
+        options:
+          - ""
+          - kuso
+          - zako
+          - both
+        default: ""
+
 permissions:
   contents: write   # あおり文の使用済み記録(taunts_used.json)を保存するため
 
@@ -43,6 +53,7 @@ jobs:
           DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
           LINE_MESSAGE_PREFIX: ${{ inputs.note }}
           LINE_TAUNT_TEXT: ${{ inputs.taunt }}
+          LINE_TAUNT_TARGET: ${{ inputs.target }}
         run: python -m src.notify_line
 
       # 使用済みあおり文の記録をコミット（シーズン中の重複防止を永続化）

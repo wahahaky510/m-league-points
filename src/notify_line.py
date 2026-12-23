@@ -66,6 +66,67 @@ TAUNTS = [
 ]
 
 
+# 既存35種の番号は変更しない（taunts_used.json との互換性）。
+ZAKO_TAUNTS = [
+    "🀄 今週の雑魚は {name}（{pt}）。最下位じゃないからって安心している場合ではありません。",
+    "🀄 雑魚 {name}（{pt}）。クソ雑魚のおかげで今日も6位です。",
+    "🀄 雑魚 {name}（{pt}）。6位をキープ。安定感だけは素晴らしい。",
+    "🀄 雑魚 {name}（{pt}）。クソ雑魚まであと一歩。ラス回避はお早めに。",
+    "🀄 雑魚 {name}（{pt}）。順位表の下から読むと優勝争い。",
+    "🀄 雑魚 {name}（{pt}）。下に一人いる、それが今週の安心材料。",
+    "🀄 雑魚 {name}（{pt}）。上位争いよりもラス回避が熱い。",
+    "🀄 雑魚 {name}（{pt}）。浮上の気配は次週に持ち越しです。",
+    "🀄 雑魚 {name}（{pt}）。クソ雑魚の席、予約はまだ早いですよ。",
+    "🀄 雑魚 {name}（{pt}）。順位表の下段からお届けしております。",
+    "🀄 雑魚 {name}（{pt}）。今週もギリギリ最下位回避。",
+    "🀄 雑魚 {name}（{pt}）。首位より、まずは5位を目指しましょう。",
+    "🀄 雑魚 {name}（{pt}）。ポイント争奪戦、下位部門で奮闘中。",
+    "🀄 雑魚 {name}（{pt}）。ラス回避に全力を注ぐ一週間でした。",
+    "🀄 雑魚 {name}（{pt}）。そろそろ逆転劇の予告編をお願いします。",
+]
+BOTH_TAUNTS = [
+    "🀄 雑魚 {name}（{pt}）とクソ雑魚 {last_name}（{last_pt}）。下位争いだけは見応えがあります。",
+    "🀄 雑魚 {name}（{pt}）、クソ雑魚 {last_name}（{last_pt}）。順位表の下段は今日も平常運転。",
+    "🀄 雑魚 {name} とクソ雑魚 {last_name}。最下位争い、絶賛開催中。",
+    "🀄 雑魚 {name}（{pt}）とクソ雑魚 {last_name}（{last_pt}）。二人揃って浮上待ち。",
+    "🀄 雑魚 {name}、クソ雑魚 {last_name}。今週のラス回避ダービーはこちら。",
+    "🀄 雑魚 {name}（{pt}）とクソ雑魚 {last_name}（{last_pt}）。下位部門の主役たち。",
+    "🀄 雑魚 {name}、クソ雑魚 {last_name}。下から数えればワンツーフィニッシュ。",
+    "🀄 雑魚 {name}（{pt}）、クソ雑魚 {last_name}（{last_pt}）。来週こそ順位表を駆け上がれ。",
+    "🀄 雑魚 {name} とクソ雑魚 {last_name}。いつでも入れ替わり歓迎の下位席。",
+    "🀄 雑魚 {name}（{pt}）、クソ雑魚 {last_name}（{last_pt}）。今週の下位コンビ。",
+    "🀄 雑魚 {name} とクソ雑魚 {last_name}。上位の背中を追う旅はまだ続く。",
+    "🀄 雑魚 {name}（{pt}）、クソ雑魚 {last_name}（{last_pt}）。反撃の狼煙はいつ上がる？",
+    "🀄 雑魚 {name} とクソ雑魚 {last_name}。ラス回避レース、次戦もお楽しみに。",
+    "🀄 雑魚 {name}（{pt}）とクソ雑魚 {last_name}（{last_pt}）。順位表の守り神たち。",
+    "🀄 雑魚 {name} とクソ雑魚 {last_name}。下位席の争奪戦も佳境です。",
+]
+ALL_TAUNTS = TAUNTS + ZAKO_TAUNTS + BOTH_TAUNTS
+TARGET_RANGES = {
+    "kuso": range(len(TAUNTS)),
+    "zako": range(len(TAUNTS), len(TAUNTS) + len(ZAKO_TAUNTS)),
+    "both": range(len(TAUNTS) + len(ZAKO_TAUNTS), len(ALL_TAUNTS)),
+}
+
+
+def _next_path(season: str) -> Path:
+    return ROOT / "data" / "seasons" / season / "taunt_next.json"
+
+
+def _scheduled_override(season: str) -> str:
+    """次回の定期配信だけ適用。手動送信では消費しない。"""
+    import os
+
+    p = _next_path(season)
+    if os.getenv("GITHUB_EVENT_NAME") != "schedule" or not p.exists():
+        return ""
+    target = json.loads(p.read_text(encoding="utf-8"))["target"]
+    if target not in TARGET_RANGES:
+        raise ValueError(f"不正な次回あおり対象: {target}")
+    return target
+
+
+
 def _used_path(season: str) -> Path:
     return ROOT / "data" / "seasons" / season / "taunts_used.json"
 
@@ -80,26 +141,34 @@ def _load_used(season: str) -> list[int]:
         return []
 
 
-def choose_taunt(season: str, kuso) -> tuple[int, str]:
-    """未使用のあおり文からランダムに1つ選ぶ（全部使い切ったら一巡してリセット）。
-
-    戻り値: (インデックス, 整形済みテキスト)。ここでは used を保存しない
-    （送信成功後に persist_taunt で確定する）。
-    """
+def choose_taunt(season: str, members, target: str = "") -> tuple[int, str]:
+    """対象を70/20/10で抽選し、対象別の未使用文から選ぶ。"""
+    if not members:
+        return -1, "🀄 Mリーグ ポイント争奪戦"
+    target = target or random.choices(["kuso", "zako", "both"], weights=[70, 20, 10], k=1)[0]
+    if target not in TARGET_RANGES:
+        raise ValueError(f"不正なあおり対象: {target}")
+    if len(members) < 2:
+        if target != "kuso":
+            raise ValueError("下位2名の順位データが不足しています")
+    group = TARGET_RANGES[target]
     used = set(_load_used(season))
-    available = [i for i in range(len(TAUNTS)) if i not in used]
-    if not available:  # 全部使い切ったら新しい一巡
-        available = list(range(len(TAUNTS)))
+    available = [i for i in group if i not in used] or list(group)
     idx = random.choice(available)
-    pt = f"{kuso.point:+.1f}"
-    return idx, TAUNTS[idx].format(name=kuso.name, pt=pt)
+    last = members[-1]
+    subject = last if target == "kuso" else members[-2]
+    return idx, ALL_TAUNTS[idx].format(
+        name=subject.name, pt=f"{subject.point:+.1f}",
+        last_name=last.name, last_pt=f"{last.point:+.1f}",
+    )
 
 
 def persist_taunt(season: str, idx: int) -> None:
-    """送信できたあおり文のインデックスを使用済みに記録する。"""
+    """送信成功後、対象別に使用履歴を更新する。他の対象の履歴は維持する。"""
+    group = next(g for g in TARGET_RANGES.values() if idx in g)
     used = _load_used(season)
-    if len(used) >= len(TAUNTS):
-        used = []  # 一巡完了 → リセットして今回分から新サイクル
+    if all(i in used for i in group):
+        used = [i for i in used if i not in group]
     if idx not in used:
         used.append(idx)
     p = _used_path(season)
@@ -179,13 +248,16 @@ def send(settings: Settings, snap: Snapshot, wait_public: bool = True) -> None:
         if not _wait_until_public(img):
             raise RuntimeError(f"画像URLが公開されませんでした: {img}")
 
-    kuso = snap.members[-1] if snap.members else None
-    idx, taunt_text = choose_taunt(snap.season, kuso) if kuso else (-1, "🀄 Mリーグ ポイント争奪戦")
-    # 手動実行であおり文を指定した場合はそれを使う（ランダム枠は消費しない）
     import os
     custom = os.getenv("LINE_TAUNT_TEXT", "").strip()
+    scheduled_target = _scheduled_override(snap.season) if not custom else ""
+    manual_target = os.getenv("LINE_TAUNT_TARGET", "").strip()
     if custom:
         idx, taunt_text = -1, custom
+    else:
+        idx, taunt_text = choose_taunt(snap.season, snap.members, scheduled_target or manual_target)
+        if scheduled_target and idx < 0:
+            raise RuntimeError("次回指定に必要な順位データがありません")
 
     headers = {
         "Authorization": f"Bearer {settings.line_channel_access_token}",
@@ -198,6 +270,8 @@ def send(settings: Settings, snap: Snapshot, wait_public: bool = True) -> None:
         raise RuntimeError(f"LINE送信エラー: {resp.status_code} {resp.text}")
     if idx >= 0:
         persist_taunt(snap.season, idx)  # 送信成功後に使用済み確定
+    if scheduled_target:
+        _next_path(snap.season).unlink()
     print(f"✅ LINE送信完了（あおり文 #{idx + 1}）")
 
 
