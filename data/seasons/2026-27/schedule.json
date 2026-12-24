@@ -6275,27 +6275,113 @@
     "date": "2026-12-24",
     "weekday": "木",
     "teams": [
-      "赤坂ドリブンズ",
-      "EX風林火山",
+      "渋谷ABEMAS",
       "KADOKAWAサクラナイツ",
-      "渋谷ABEMAS"
+      "EX風林火山",
+      "赤坂ドリブンズ"
     ],
-    "finished": false,
+    "finished": true,
     "key": "L001_S025_0059-0",
-    "results": null
+    "results": [
+      {
+        "round": "第1回戦",
+        "scores": [
+          [
+            "松本吉弘",
+            49.2
+          ],
+          [
+            "尻無濱航",
+            7.7
+          ],
+          [
+            "二階堂亜樹",
+            -15.4
+          ],
+          [
+            "園田賢",
+            -41.5
+          ]
+        ]
+      },
+      {
+        "round": "第2回戦",
+        "scores": [
+          [
+            "勝又健志",
+            65.3
+          ],
+          [
+            "堀慎吾",
+            10.6
+          ],
+          [
+            "白鳥翔",
+            -21.4
+          ],
+          [
+            "浅見真紀",
+            -54.5
+          ]
+        ]
+      }
+    ]
   },
   {
     "date": "2026-12-24",
     "weekday": "木",
     "teams": [
-      "EARTH JETS",
       "KONAMI 麻雀格闘倶楽部",
-      "BEAST X",
-      "U-NEXT Pirates"
+      "U-NEXT Pirates",
+      "EARTH JETS",
+      "BEAST X"
     ],
-    "finished": false,
+    "finished": true,
     "key": "L001_S025_0059-1",
-    "results": null
+    "results": [
+      {
+        "round": "第1回戦",
+        "scores": [
+          [
+            "佐々木寿人",
+            74.4
+          ],
+          [
+            "瑞原明奈",
+            -1.4
+          ],
+          [
+            "HIRO柴田",
+            -26.3
+          ],
+          [
+            "鈴木大介",
+            -46.7
+          ]
+        ]
+      },
+      {
+        "round": "第2回戦",
+        "scores": [
+          [
+            "下石戟",
+            57.0
+          ],
+          [
+            "仲林圭",
+            5.4
+          ],
+          [
+            "石井一馬",
+            -21.0
+          ],
+          [
+            "高宮まり",
+            -41.4
+          ]
+        ]
+      }
+    ]
   },
   {
     "date": "2026-12-25",
@@ -6763,6 +6849,118 @@
     ],
     "finished": false,
     "key": "L001_S025_0094-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-08",
+    "weekday": "月",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0001-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-09",
+    "weekday": "火",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0002-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-11",
+    "weekday": "木",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0003-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-12",
+    "weekday": "金",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0004-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-15",
+    "weekday": "月",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0005-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-16",
+    "weekday": "火",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0006-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-18",
+    "weekday": "木",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0007-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-19",
+    "weekday": "金",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0008-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-22",
+    "weekday": "月",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0009-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-23",
+    "weekday": "火",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0010-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-25",
+    "weekday": "木",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0011-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-26",
+    "weekday": "金",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0012-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-29",
+    "weekday": "月",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0013-0",
+    "results": null
+  },
+  {
+    "date": "2027-03-30",
+    "weekday": "火",
+    "teams": [],
+    "finished": false,
+    "key": "L001_S026_0014-0",
     "results": null
   }
 ]
